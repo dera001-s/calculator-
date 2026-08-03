@@ -1,0 +1,162 @@
+:root {
+  --main-bg: hsl(222, 26%, 31%);
+  --keypad-bg: hsl(223, 31%, 20%);
+  --screen-bg: hsl(224, 36%, 15%);
+
+  --key-bg: hsl(30, 25%, 89%);
+  --key-shadow: hsl(28, 16%, 65%);
+  --key-text: hsl(221, 14%, 31%);
+
+  --special-key-bg: hsl(225, 21%, 49%);
+  --special-key-shadow: hsl(224, 28%, 35%);
+
+  --equal-key-bg: hsl(6, 63%, 50%);
+  --equal-key-shadow: hsl(6, 70%, 34%);
+  --text-color: whitesmoke;
+  --heading-color:whitesmoke;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--main-bg);
+  font-family: "League Spartan", sans-serif;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  display: flex;
+}
+.calculator {
+  width: 540px;
+  padding: 20px;
+}
+.theme {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--heading-color);
+  margin-bottom: 20px;
+}
+.theme-switch {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+}
+.numbers {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 5px;
+  font-size: 12px;
+  color: var(--heading-color);
+}
+.toggle-bar {
+  width: 60px;
+  height: 20px;
+  background-color: var(--key-bg);
+  border-radius: 20px;
+  position: relative;
+}
+.toggle-circle {
+  width: 15px;
+  height: 15px;
+  background-color: var(--equal-key-bg);
+  border-radius: 50%;
+  cursor: pointer;
+  position: absolute;
+  transition: left 0.2s ease;
+  left: 3px;
+  top: 2px;
+}
+.screen {
+  background-color: var(--screen-bg);
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+}
+.screen input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-color);
+  font-size: 52px;
+  font-weight: bold;
+  text-align: right;
+  height: 80px;
+}
+.buttons {
+  background-color: var(--keypad-bg);
+  padding: 24px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.buttons button {
+  height: 64px;
+  border: none;
+  font-size: 24px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  background: var(--key-bg);
+  color: var(--key-text);
+  box-shadow: 0 4px var(--key-shadow);
+}
+.reset,
+.equal {
+  grid-column: span 2;
+}
+.buttons .reset {
+  background-color: var(--special-key-bg);
+  color: var(--text-color);
+  box-shadow: 0 4px var(--special-key-shadow);
+}
+.buttons .equal {
+  background-color: var(--equal-key-bg);
+  color: var(--text-color);
+  box-shadow: 0 4px var(--equal-key-shadow);
+}
+.buttons .del {
+  background-color: var(--special-key-bg);
+  color: var(--text-color);
+  box-shadow: 0 4px var(--special-key-shadow);
+}
+.theme-2 {
+  --main-bg: hsl(0, 0%, 90%);
+  --keypad-bg: hsl(0, 5%, 81%);
+  --screen-bg: hsl(0, 0%, 93%);
+
+  --key-bg: hsl(45, 7%, 89%);
+  --key-shadow: hsl(35, 11%, 61%);
+  --key-text: hsl(60, 10%, 19%);
+
+  --special-key-bg: hsl(185, 42%, 37%);
+  --special-key-shadow: hsl(185, 58%, 25%);
+
+  --equal-key-bg: hsl(25, 98%, 40%);
+  --equal-key-shadow: hsl(25, 99%, 27%);
+  --text-color: hsl(60, 10%, 19%);
+  --heading-color:hsl(60,10%,19%);
+}
+
+.theme-3 {
+  --main-bg: hsl(268, 75%, 9%);
+  --keypad-bg: hsl(268, 71%, 12%);
+  --screen-bg: hsl(268, 71%, 12%);
+
+  --key-bg: hsl(268, 47%, 21%);
+  --key-shadow: hsl(290, 70%, 36%);
+  --key-text: hsl(52, 100%, 62%);
+
+  --special-key-bg: hsl(281, 89%, 26%);
+  --special-key-shadow: hsl(285, 91%, 52%);
+
+  --equal-key-bg: hsl(176, 100%, 44%);
+  --equal-key-shadow: hsl(177, 92%, 70%);
+
+  --text-color: hsl(52, 100%, 62%);
+  --heading-color: hsl(52, 100%, 62%);
+}
